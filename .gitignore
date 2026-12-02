@@ -1,0 +1,8 @@
+.env
+state.json
+state.json.tmp
+visit-doctor
+*.exe
+.idea/
+coverage.out
+coverage.html
